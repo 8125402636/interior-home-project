@@ -1,0 +1,97 @@
+<style>
+  .service-card, .client-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+  }
+  .service-card:hover, .client-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px var(--glow-color);
+  }
+  .service-card h5 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+  }
+  .service-card h5:hover {
+    text-shadow: 0 0 8px currentColor,
+                 0 0 15px currentColor,
+                 0 0 25px currentColor;
+    transform: scale(1.05);
+  }
+  .client-card img {
+    width: 100px;
+    height: auto;
+    transition: transform 0.3s ease;
+  }
+  .client-card:hover img {
+    transform: scale(1.1);
+  }
+</style>
+
+<div style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); padding:50px; border-radius:20px; margin-top:40px;">
+  
+  <!-- Special Services -->
+  <h2 style="color:white; text-align:center; margin-bottom:30px;">🌟 Special Services</h2>
+  <div class="row g-4">
+    <div class="col-md-4 col-sm-6">
+      <div class="service-card" style="--glow-color:#f8c471; color:#f8c471;">
+        <i class="fas fa-couch fa-2x"></i>
+        <h5>Custom Furniture Design</h5>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="service-card" style="--glow-color:#82e0aa; color:#82e0aa;">
+        <i class="fas fa-paint-roller fa-2x"></i>
+        <h5>Interior Makeovers</h5>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="service-card" style="--glow-color:#5dade2; color:#5dade2;">
+        <i class="fas fa-lightbulb fa-2x"></i>
+        <h5>Lighting Solutions</h5>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clients -->
+  <h2 style="color:white; text-align:center; margin:50px 0 30px;">🤝 Our Clients</h2>
+  <div class="row g-4">
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#f7dc6f;">
+        <img src="images/client1.png" alt="Client 1">
+      </div>
+    </div>
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#76d7c4;">
+        <img src="images/client2.png" alt="Client 2">
+      </div>
+    </div>
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#bb8fce;">
+        <img src="images/client3.png" alt="Client 3">
+      </div>
+    </div>
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#5dade2;">
+        <img src="images/client4.png" alt="Client 4">
+      </div>
+    </div>
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#f8c471;">
+        <img src="images/client5.png" alt="Client 5">
+      </div>
+    </div>
+    <div class="col-md-2 col-sm-4 col-6">
+      <div class="client-card" style="--glow-color:#82e0aa;">
+        <img src="images/client6.png" alt="Client 6">
+      </div>
+    </div>
+  </div>
+</div>
